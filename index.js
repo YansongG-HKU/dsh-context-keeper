@@ -18,6 +18,10 @@ import { registerPanel } from './lib/panel.js'
 
 export const inject = ['agents']
 
+/** Runtime version export: kept in sync with package.json so the lifecycle engine can detect drift. */
+export const SERVICE_VERSION = '0.1.6'
+
+
 const PROMPT_SECTION =
   'Context tools are available: `context_status` shows the budget, `context_search` searches the full history including ' +
   'compacted parts, `context_restore` reads exact earlier rows, and `context_compact` folds a chosen old span. ' +

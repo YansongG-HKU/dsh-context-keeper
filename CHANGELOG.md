@@ -3,6 +3,10 @@
 All notable changes to `dsh-context-keeper` are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/).
 
+## [0.1.6] — 2026-12-02
+
+- Add a SERVICE_VERSION runtime export (kept in sync with package.json) so the lifecycle engine can detect version drift instead of relying on package.json alone. No behaviour change; the existing test suite passes.
+
 ## [0.1.5] — 2026-11-19
 
 - Align with DeepSeek Harness 0.2.2-rc.5: `engines.dsh` raised to `>=0.2.2-rc.5`; the session format (v4) and the Host/Client contracts are unchanged from 0.2.2-rc.3, so there is no behaviour change. 60/60 tests pass; the README compatibility lines now name 0.2.2-rc.5.
