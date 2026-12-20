@@ -3,7 +3,7 @@
 [English](README.en.md) ｜ 中文
 
 [![tests](https://github.com/YansongG-HKU/dsh-context-keeper/actions/workflows/ci.yml/badge.svg)](https://github.com/YansongG-HKU/dsh-context-keeper/actions/workflows/ci.yml)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2-blue)](package.json)
 
 > **兼容性（DSH 0.3.0-rc.2，2026-12-15 实测）**：Host/Client 契约（tools.register / systemPrompt.section / agent/pre-step / slots / locale）与 0.2.2-rc.5 相比无本插件依赖的破坏性变化；测试依赖仍 vendored 在 0.2.2-rc.1，本地回归 60/60 通过，真实 0.3.0-rc.2 桌面运行时正常注册工具与面板。
@@ -195,7 +195,7 @@ git clone https://github.com/YansongG-HKU/dsh-context-keeper
 
 ## License
 
-MIT，见 [LICENSE](LICENSE)。摘要提示词沿用 DSH 官方 `dsh-compaction-basic`（MIT）；`test/vendor/` 内 vendored 的测试依赖均为各自 MIT 许可，见 [test/vendor/README.md](test/vendor/README.md)。
+MITNC-1.0，见 [LICENSE](LICENSE)。摘要提示词沿用 DSH 官方 `dsh-compaction-basic`（MIT）；`test/vendor/` 内 vendored 的测试依赖均为各自 MIT 许可，见 [test/vendor/README.md](test/vendor/README.md)。
 
 ### 正则搜索的执行限制
 

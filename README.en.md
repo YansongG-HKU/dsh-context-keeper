@@ -3,7 +3,7 @@
 **English** | [简体中文](README.md)
 
 [![tests](https://github.com/YansongG-HKU/dsh-context-keeper/actions/workflows/ci.yml/badge.svg)](https://github.com/YansongG-HKU/dsh-context-keeper/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 A native DeepSeek Harness (DSH) plugin that makes **long sessions genuinely cheaper** while **keeping the model sharp**.
 
@@ -178,7 +178,7 @@ test/vendor/           Vendored test-only DSH 0.2.2-rc.1 dependency tree (see te
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright (c) YansongG-HKU.
+Released under the [MITNC-1.0 License](LICENSE). Copyright (c) YansongG-HKU.
 
 The summary prompt follows DSH's official `dsh-compaction-basic` (MIT). The test dependencies vendored under `test/vendor/` are each MIT-licensed; see [test/vendor/README.md](test/vendor/README.md).
 
